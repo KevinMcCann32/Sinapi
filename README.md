@@ -1,4 +1,6 @@
-# Sinapi v0.1.1a
-Brand and interface refinement. Replace index.html in the existing Sinapi GitHub Pages publishing directory. No external assets or build step. Existing local storage key sinapi.v1 is unchanged; export a backup before updating. Use fictional data only. Browser storage and JSON exports are not encrypted. Account balances remain independent of transactions.
+# Sinapi v0.2.0
+Replace index.html in the existing GitHub Pages repository. Export JSON first. Same local storage key; older backups migrate with empty new modules.
 
-Changes: inline gold sprout, embedded SVG favicon, collapsible mobile navigation, responsive metric spacing.
+Budget: select month, type and category; saving replaces the matching plan. Transactions are filtered by month. Paychecks are plans only; savings and investing allocations do not automatically create expenses. History captures one manual snapshot per day. No automatic account reconciliation. Fictional data only; storage and exports are unencrypted.
+
+Test: add a categorized transaction, set matching budget, check actual and remaining, save a paycheck, capture a snapshot, refresh, export/import.
