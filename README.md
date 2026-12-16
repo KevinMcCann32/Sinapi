@@ -1,4 +1,4 @@
-# Sinapi v0.3.1 — Navigation
-Replace root index.html in the existing GitHub repository after exporting a JSON backup. All 17 existing hash routes and sinapi.v1 storage remain unchanged. Desktop grouped sidebar; mobile bottom navigation and section links; Settings in mobile header. Wealth calculator retains #wealth. No financial logic changed. Use fictional data only.
+# Sinapi v0.3.2 — Home Experience
+Replace index.html after exporting a JSON backup. Existing financial storage key sinapi.v1 is unchanged. Display preferences use sinapi.display.v1 separately.
 
-Test every route, mobile navigation, Settings, browser back/forward, and persistence.
+Home includes selectable net worth or monthly cash flow, local greeting, light/dark appearance, Home-only balance masking, actual snapshot chart with calendar-period filters, quick links, monthly summary, bills and first incomplete goal, and rotating daily reflection/affirmation. Available cash is deferred because existing accounts lack liquidity classifications. No financial calculation changes outside Home. Dark theme is foundational; remaining modules need visual QA. Use fictional data only.
