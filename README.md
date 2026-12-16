@@ -1,1 +1,2 @@
-Sinapi v0.3.4 — prototype. Export backup before replacing index.html. Legacy linked transactions and transactions touching manually reset balances are locked. New transactions support transfers, payments, refunds and reporting-only entries. Custom categories can be added. No bank sync. Use fictional data only. Browser acceptance testing required.
+Sinapi v0.3.5 — Cash Flow preview
+Replace index.html after exporting a backup. Existing storage key retained. Monthly forecasts are manually entered full-month totals. Existing paycheck plans remain reference records. Bill matching does not post transactions. Alternative budget methods are labels only. No daily liquidity forecast. Use fictional data only.
