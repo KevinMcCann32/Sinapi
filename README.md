@@ -1,2 +1,3 @@
-Sinapi v0.3.6 — Calendar and liquidity prototype
-Back up records before replacing index.html. Dated income forecasts are separate from monthly targets. Forecast starts today; only known dated cash events included. Optional variable budget is placed at month end. Match statement payments only if not already reflected in entered remaining balance. Browser and financial regression testing pending. Fictional data only.
+Sinapi v0.3.6a — stabilization preview
+Back up records before replacing index.html.
+Includes overdue direct obligations, funding account warnings, editable income forecasts, variance matching, calendar dots and collapsible forecast settings. Historical unmatched bills may overstate overdue obligations. Future estimated statements and full regression testing remain pending. Use fictional data only.
