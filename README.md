@@ -1,6 +1,6 @@
-# Sinapi v0.2.0
-Replace index.html in the existing GitHub Pages repository. Export JSON first. Same local storage key; older backups migrate with empty new modules.
+# Sinapi v0.2.1
+Replace index.html in the existing GitHub Pages repository after exporting a JSON backup. Same storage key; older backups gain an empty bills array.
 
-Budget: select month, type and category; saving replaces the matching plan. Transactions are filtered by month. Paychecks are plans only; savings and investing allocations do not automatically create expenses. History captures one manual snapshot per day. No automatic account reconciliation. Fictional data only; storage and exports are unencrypted.
+Analytics: monthly income, expenses, category breakdown and recorded net-worth chart. Bills: manual recurring reminders, monthly equivalents and advance due date (no automatic posting). Reconciliation: optional transaction-account link, with reversal on edits/deletion. Link only transactions not already included in balances. Transfers and principal payments are unsupported. Do not use real financial data; local storage is unencrypted.
 
-Test: add a categorized transaction, set matching budget, check actual and remaining, save a paycheck, capture a snapshot, refresh, export/import.
+Test with fictional data: create asset $100, link $20 expense (balance $80), edit to $30 ($70), delete ($100). Check analytics, bills, snapshots, refresh and backup import. Browser testing remains pending.
