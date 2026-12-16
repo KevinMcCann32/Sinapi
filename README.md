@@ -1,4 +1,3 @@
-# Sinapi v0.3.2 — Home Experience
-Replace index.html after exporting a JSON backup. Existing financial storage key sinapi.v1 is unchanged. Display preferences use sinapi.display.v1 separately.
-
-Home includes selectable net worth or monthly cash flow, local greeting, light/dark appearance, Home-only balance masking, actual snapshot chart with calendar-period filters, quick links, monthly summary, bills and first incomplete goal, and rotating daily reflection/affirmation. Available cash is deferred because existing accounts lack liquidity classifications. No financial calculation changes outside Home. Dark theme is foundational; remaining modules need visual QA. Use fictional data only.
+# Sinapi v0.3.3
+Replace index.html in GitHub Pages after exporting a fictional-data backup.
+Grouped accounts, dedicated hash routes, progressive forms, account classification, manual balance history, linked collateral, inclusion controls, and available cash on Home. Existing accounts migrate as Uncategorized; existing balances and IDs are retained. Historical snapshots are not rewritten. Linked transaction reconciliation remains incremental; transfers and full ledger are deferred. Masking covers Home and account displays, not forms or other modules. No authentication or encryption. Use fictional data only.
