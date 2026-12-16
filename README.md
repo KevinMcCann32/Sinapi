@@ -1,2 +1,4 @@
-Sinapi v0.3.5 — Cash Flow preview
-Replace index.html after exporting a backup. Existing storage key retained. Monthly forecasts are manually entered full-month totals. Existing paycheck plans remain reference records. Bill matching does not post transactions. Alternative budget methods are labels only. No daily liquidity forecast. Use fictional data only.
+# Sinapi v0.3.5a
+Replace index.html after exporting a JSON backup. Existing storage key retained. Fictional data only.
+
+New: compact Cash Flow dashboard, expandable bill schedules, payment account linking, exact amount/account manual matching, manual card statement details and partial monthly liquidity outlook. Card payments are excluded from expense matching. Existing bills default to unassigned expense schedules; classify loans manually. Statement remaining balance must be updated manually; no automatic statement generation or payment reconciliation. Existing historical schedules cannot be reconstructed. Do not duplicate bills in variable spending. Browser and migration acceptance testing required.
