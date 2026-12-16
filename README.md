@@ -1,3 +1,1 @@
-Sinapi v0.3.3a — Interface refinement
-
-Replace index.html after exporting a backup. Shared theme-aware navigation, compact mobile header, account list hierarchy, spacing, chart contrast and icon controls. No financial calculations or storage schema changed. Browser acceptance testing pending. Fictional data only.
+Sinapi v0.3.4 — prototype. Export backup before replacing index.html. Legacy linked transactions and transactions touching manually reset balances are locked. New transactions support transfers, payments, refunds and reporting-only entries. Custom categories can be added. No bank sync. Use fictional data only. Browser acceptance testing required.
