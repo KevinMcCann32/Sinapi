@@ -1,3 +1,3 @@
-Sinapi v0.3.6a — stabilization preview
-Back up records before replacing index.html.
-Includes overdue direct obligations, funding account warnings, editable income forecasts, variance matching, calendar dots and collapsible forecast settings. Historical unmatched bills may overstate overdue obligations. Future estimated statements and full regression testing remain pending. Use fictional data only.
+# Sinapi v0.3.6b — Credit Card & Payment Integration
+
+Replace index.html after exporting a backup. Storage schema unchanged. Bills displays confirmed card obligations and selected-month estimated statements. Calendar and liquidity use the same estimates. Estimates use recorded card liability less unpaid statement, unmatched scheduled future card charges, monthly closing/due dates and current payment strategy. Future minimum/custom amounts are proxies; no interest, fees or unscheduled purchases are predicted. Stale statement cycles require updating. Optional variable budget remains a separate bank-funded estimate; avoid overlapping card spending. Confirmed payments are reconciled through Accounts. No actual balances are changed by projections. Browser and full regression testing remain required. Fictional data only.
