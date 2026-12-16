@@ -1,3 +1,3 @@
-# Sinapi v0.3.3
-Replace index.html in GitHub Pages after exporting a fictional-data backup.
-Grouped accounts, dedicated hash routes, progressive forms, account classification, manual balance history, linked collateral, inclusion controls, and available cash on Home. Existing accounts migrate as Uncategorized; existing balances and IDs are retained. Historical snapshots are not rewritten. Linked transaction reconciliation remains incremental; transfers and full ledger are deferred. Masking covers Home and account displays, not forms or other modules. No authentication or encryption. Use fictional data only.
+Sinapi v0.3.3a — Interface refinement
+
+Replace index.html after exporting a backup. Shared theme-aware navigation, compact mobile header, account list hierarchy, spacing, chart contrast and icon controls. No financial calculations or storage schema changed. Browser acceptance testing pending. Fictional data only.
