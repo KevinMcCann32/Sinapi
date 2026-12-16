@@ -1,2 +1,2 @@
-# Sinapi v0.3.5b
-Replace index.html on GitHub Pages after exporting a backup. Existing storage key and records retained. Independent monthly method plans are initialized from legacy expense budgets and goal reserve. Percentage targets classify variable expenses; scheduled bills default to needs. Goal reserves are additional planned amounts, not automatically matched transfers. Suggestions require approval and never post transactions. Prototype: fictional data only. Browser and migration acceptance testing required.
+Sinapi v0.3.6 — Calendar and liquidity prototype
+Back up records before replacing index.html. Dated income forecasts are separate from monthly targets. Forecast starts today; only known dated cash events included. Optional variable budget is placed at month end. Match statement payments only if not already reflected in entered remaining balance. Browser and financial regression testing pending. Fictional data only.
